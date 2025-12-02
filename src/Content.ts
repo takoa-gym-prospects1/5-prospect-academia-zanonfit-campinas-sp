@@ -119,7 +119,7 @@ export const content: ContentConfig = {
   // --- BANNER TOPO ---
   banner: {
     enabled: true, // true = aparece, false = esconde
-    message: "PROMOÇÃO DE FIM DE ANO | 40% de Desconto no Plano Anual por Tempo Limitado!",
+    message: "PROMOÇÃO DE FIM DE ANO | 12% de Desconto no Plano Trimestral por Tempo Limitado!",
     highlightText: "PROMOÇÃO DE FIM DE ANO ", // Parte do texto que pode ter cor diferente (opcional)
     endDate: "2025-12-31T23:59:59", // Data fim do countdown (Formato ISO: YYYY-MM-DDTHH:mm:ss)
     styles: {
