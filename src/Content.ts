@@ -73,17 +73,17 @@ export const content: ContentConfig = {
   // 2. SEO E METADADOS
   // ==================================================================================
   seo: {
-    title: "Zanon Fit - Começe 2026 Em Forma: Garanta Sua Matrícula Com Desconto",
+    title: "Academia Dinâmica - Começe 2026 Em Forma: Garanta Sua Matrícula Com Desconto",
     description: "Treinos inovadores, profissionais qualificados e um ambiente acolhedor",
-    domain: "https://zanonfit.netlify.app", // URL do site (sem barra no final)
+    domain: "https://academiadinamica.netlify.app", // URL do site (sem barra no final)
     path: "/",
     themeColor: "#ff0000ff", // Cor do tema (barra de endereço mobile)
     keywords: "academia, musculação, fitness, saúde, treino, jiu jitsu, muay thai, fit dance, lutas, funcional, campinas, academia perto de mim",
     og: {
-      title: "Zanon Fit - Começe 2026 Em Forma: Garanta Sua Matrícula Com Desconto",
+      title: "Academia Dinâmica - Começe 2026 Em Forma: Garanta Sua Matrícula Com Desconto",
       description: "Treinos inovadores, profissionais qualificados e um ambiente acolhedor",
       type: "website",
-      siteName: "Zanon Fit",
+      siteName: "Academia Dinâmica",
       image: "/images/preview.webp", // Caminho da imagem de preview (1200x630 recomendado)
       locale: "pt_BR",
     },
@@ -96,15 +96,15 @@ export const content: ContentConfig = {
   // 3. INFORMAÇÕES BÁSICAS DA EMPRESA
   // ==================================================================================
   infos: {
-    name: "Zanon Fit",
+    name: "Academia Dinâmica",
     cnpj: "00.000.000/0001-00",
-    phone: "(19) 98926-8941",
-    whatsapp: "5519989268941", // Apenas números, com código do país (55) e DDD
-    email: "contato@zanonfit.com.br",
-    address: "Av. Luiz Antônio Pinheiro Porto, 332, Residencial Porto Seguro, Campinas - SP",
-    mapsLink: "https://maps.app.goo.gl/FLQTQu1v7Rh4xpzU8", // Link para abrir no Google Maps
+    phone: "(19) 98976-7170",
+    whatsapp: "5519989767170", // Apenas números, com código do país (55) e DDD
+    email: "contato@academiadinamica.com.br",
+    address: "Av. Mário Trevenzoli - Campinas, SP, 13056-159",
+    mapsLink: "https://maps.app.goo.gl/rpXnSiRNG1XPP1ih9", // Link para abrir no Google Maps
     // Iframe do Google Maps (Copiar do Google Maps -> Compartilhar -> Incorporar um mapa)
-    mapsEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d29387.415945372995!2d-47.20870632568359!3d-22.971320799999983!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c8b73a4a8b6e6b%3A0xd70eacddeba00b65!2sZanon%20fit%20academia!5e0!3m2!1spt-BR!2sbr!4v1764703811800!5m2!1spt-BR!2sbr",
+    mapsEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3672.974168872992!2d-47.144114625042505!3d-22.987977340777146!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c8b7a15d75e4b9%3A0x7f19e14f41eeac02!2sacademia%20dinamica!5e0!3m2!1spt-BR!2sbr!4v1765213177885!5m2!1spt-BR!2sbr",
   },
 
   // ==================================================================================
@@ -119,7 +119,7 @@ export const content: ContentConfig = {
   // --- BANNER TOPO ---
   banner: {
     enabled: true, // true = aparece, false = esconde
-    message: "PROMOÇÃO DE FIM DE ANO | 12% de Desconto no Plano Trimestral por Tempo Limitado!",
+    message: "PROMOÇÃO DE FIM DE ANO | 20% de Desconto no Plano Anual por Tempo Limitado!",
     highlightText: "PROMOÇÃO DE FIM DE ANO ", // Parte do texto que pode ter cor diferente (opcional)
     endDate: "2025-12-31T23:59:59", // Data fim do countdown (Formato ISO: YYYY-MM-DDTHH:mm:ss)
     styles: {
@@ -132,8 +132,8 @@ export const content: ContentConfig = {
   // --- NAVBAR ---
   navbar: {
     enabled: true,
-    logoText: "ZANON ",
-    logoTextHighlight: "FIT",
+    logoText: "ACADEMIA ",
+    logoTextHighlight: "DINÂMICA",
     ctaButtonText: "Matricule-se",
     menuItems: [
       { label: 'Início', href: '#hero' },
@@ -147,7 +147,7 @@ export const content: ContentConfig = {
   // --- HERO SECTION (Principal) ---
   hero: {
     enabled: true,
-    badge: "Res. Porto Seguro, Campinas/SP", //Nova unidade aberta"
+    badge: "jd. são pedro, Campinas/SP", //Nova unidade aberta"
     headline: {
       part1: "TRANSFORME SEU CORPO,", // Primeira linha
       part2: "RENOVE SUA",            // Segunda linha
@@ -173,7 +173,7 @@ export const content: ContentConfig = {
     items: [
       {
         value: "4.9/5.0",
-        label: "+190 Avaliações no Google",
+        label: "+100 Avaliações no Google",
         icon: "Star" // Nome do ícone (lógica no componente)
       },
       {
@@ -182,7 +182,7 @@ export const content: ContentConfig = {
         icon: Users
       },
       {
-        value: "8 Anos",
+        value: "Desde 2020",
         label: "Transformando Vidas",
         icon: Calendar
       }
@@ -342,9 +342,10 @@ export const content: ContentConfig = {
     enabled: true,
     headline: "LOCALIZAÇÃO",
     hours: [
-      { label: "Seg - Qui", time: "05:30 - 23:00" },
-      { label: "Sex", time: "05:30 - 22:00" },
-      { label: "Sáb - Fer", time: "08:00 - 12:00" }
+      { label: "Seg - Qui", time: "05:00 - 23:00" },
+      { label: "Sex", time: "05:00 - 22:00" },
+      { label: "Sáb", time: "08:00 - 13:00" },
+      { label: "Dom", time: "09:00 - 12:00" }
     ],
     facilities: [
       { icon: Wifi, text: "Wi-Fi Grátis" },
@@ -362,32 +363,32 @@ export const content: ContentConfig = {
     subtitle: "Sem taxas escondidas. Cancele quando quiser.",
     plans: [
       {
-        name: 'Diária',
-        price: '9,90',
-        period: 'por dia',
-        features: ['Acesso à musculação', 'Sem fidelidade', 'Uso único', 'Pagamento na entrada'],
+        name: 'Anual',
+        price: '79,99',
+        period: '/mês',
+        features: ['Acesso à musculação', 'R$ 960 à vista ou 12x de R$ 79,99', 'Pacote fechado de 1 ano', 'Melhor custo-benefício'],
+        highlighted: true,
+        badgeText: "MAIS ESCOLHIDO",
+        discountText: "20% de Desconto",
+        buttonText: "Quero o Anual",
+        whatsappMessage: "Olá, tenho interesse no plano Anual."
+      },      
+      {
+        name: 'Recorrente',
+        price: '89,99',
+        period: '/mês',
+        features: ['Acesso à musculação', 'Pagamento no cartão de crédito recorrente', 'Sem taxa de cancelamento, apenas seguindo a regra de aviso prévio de 30 dias', 'Flexibilidade para cancelar quando quiser'],
         highlighted: false,
         badgeText: null,
         discountText: null,
-        buttonText: "Quero a Diária",
-        whatsappMessage: "Olá, tenho interesse no plano Diária."
-      },
-      {
-        name: 'Trimestral',
-        price: '79,90',
-        period: '/mês',
-        features: ['Acesso à musculação', '3x sem juros no cartão', 'Melhor custo-benefício', 'Fidelidade 3 meses'],
-        highlighted: true,
-        badgeText: "MAIS ESCOLHIDO",
-        discountText: "12% de Desconto",
-        buttonText: "Quero o Trimestral",
-        whatsappMessage: "Olá, tenho interesse no plano Trimestral."
+        buttonText: "Quero o Recorrente",
+        whatsappMessage: "Olá, tenho interesse no plano Recorrente."
       },
       {
         name: 'Mensal',
-        price: '89,90',
+        price: '99,99',
         period: '/mês',
-        features: ['Acesso à musculação', 'Renovação mensal', 'Sem fidelidade', 'Pagamento flexível'],
+        features: ['Acesso à musculação', 'Sem renovação automática', 'Sem fidelidade', 'Pagamento flexível'],
         highlighted: false,
         badgeText: null,
         discountText: null,
@@ -441,9 +442,9 @@ export const content: ContentConfig = {
     enabled: true,
     description: "Treine melhor, evolua mais, sinta a diferença. Aqui, resultado não é promessa — é processo.",
     socialLinks: {
-      instagram: "https://www.instagram.com/zanon_fit_academia",
-      facebook: "https://www.facebook.com/p/zanonfit",
-      youtube: "https://youtube.com/zanonfit"
+      instagram: "https://www.instagram.com/ctdinamica",
+      facebook: "https://www.facebook.com/academiadinamicacampinas",
+      youtube: "https://youtube.com/ctdinamica"
     },
     quickLinks: [
       { label: 'Início', href: '#hero' },
