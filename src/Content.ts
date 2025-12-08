@@ -101,7 +101,7 @@ export const content: ContentConfig = {
     phone: "(19) 98976-7170",
     whatsapp: "5519989767170", // Apenas números, com código do país (55) e DDD
     email: "contato@academiadinamica.com.br",
-    address: "Av. Mário Trevenzoli - Campinas, SP, 13056-159",
+    address: "Av. Mário Trevenzoli, 902, Jd. São Pedro de Viracopos - Campinas/SP",
     mapsLink: "https://maps.app.goo.gl/rpXnSiRNG1XPP1ih9", // Link para abrir no Google Maps
     // Iframe do Google Maps (Copiar do Google Maps -> Compartilhar -> Incorporar um mapa)
     mapsEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3672.974168872992!2d-47.144114625042505!3d-22.987977340777146!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c8b7a15d75e4b9%3A0x7f19e14f41eeac02!2sacademia%20dinamica!5e0!3m2!1spt-BR!2sbr!4v1765213177885!5m2!1spt-BR!2sbr",
